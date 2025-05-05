@@ -11,7 +11,7 @@ df <- read_excel("D598 Data Set.xlsx")
 duplicated(df)
 
 # Remove any duplicate rows in the data frame (if any)
-df[!duplicated(df),]
+df <- df[!duplicated(df),]
 
 # Install necessary package in order to group data
 install.packages("dplyr")
