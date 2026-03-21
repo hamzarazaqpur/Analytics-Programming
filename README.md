@@ -1,9 +1,22 @@
-<strong> **DO NOT DISTRIBUTE OR PUBLICLY POST SOLUTIONS TO THESE LABS. MAKE ALL FORKS OF THIS REPOSITORY WITH SOLUTION CODE PRIVATE. PLEASE REFER TO THE STUDENT CODE OF CONDUCT AND ETHICAL EXPECTATIONS FOR COLLEGE OF INFORMATION TECHNOLOGY STUDENTS FOR SPECIFICS. ** </strong>
+# Data Analysis and Visualization in R
 
-# WESTERN GOVERNORS UNIVERSITY
+## Overview
+This project focuses on data manipulation and visualization using R. It demonstrates how to work with data frames, perform transformations, and generate visual insights through common plot types such as scatterplots and vertical bar plots.
 
-## D598 – ANALYTICS PROGRAMMING
+## Description
+The project involves cleaning, organizing, and analyzing structured data within R data frames. Key operations include filtering, grouping, summarizing, and reshaping data to prepare it for analysis and visualization. Visualizations are used to highlight relationships between variables and to compare categorical data.
 
-Welcome to Analytics Programming!
+## Objectives
+The main objective is to effectively manipulate data and produce clear, informative visualizations that support data interpretation and insight generation.
 
-For specific task instructions and requirements for this assessment, please refer to the course page.
+## Methodology
+The workflow includes importing data, performing preprocessing and transformation steps, and creating visualizations. Scatterplots are used to explore relationships between numerical variables, while vertical bar plots are used to compare values across categories.
+
+## Technologies Used
+The project is implemented in R, utilizing libraries such as dplyr for data manipulation and ggplot2 for data visualization.
+
+## Key Features
+The project demonstrates efficient data frame operations, clear data transformation processes, and the creation of well-structured visualizations. It emphasizes readability and reproducibility.
+
+## Usage
+Scripts can be run in an R environment to reproduce the data transformations and visualizations. Users can modify the input data to explore different scenarios.
